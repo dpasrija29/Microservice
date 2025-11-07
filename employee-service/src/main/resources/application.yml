@@ -1,0 +1,37 @@
+server:
+  port: 9002
+
+Spring:
+  datasource:
+    username: root
+    password: Microsoft#1234
+    url: jdbc:mysql://localhost:3306/blogdb
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    database-platform: org.hibernate.dialect.MySQL8Dialect
+
+spring:
+  application:
+    name: EMPLOYEE-SERVICE
+  config:
+    import: "optional:configserver:http://localhost:9000"
+
+
+
+#eureka:
+#  client:
+#    register-with-eureka: true
+#    fetch-registry: true
+#    service-url:
+#      defaultZone: http://localhost:8761/eureka/
+#  instance:
+#    hostname: localhost
+
+
+
+
+
